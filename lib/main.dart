@@ -23,24 +23,38 @@ class MainApp extends StatelessWidget {
             children: [
               SizedBox(height: 20),
               Text(
-                'Bienvenue dans cet atelier !',
+                'Boréal',
                 
              style: TextStyle(
 fontSize: 24,
 fontWeight: FontWeight.bold,
-color: Colors.blueAccent,
+color: const Color.fromARGB(255, 190, 255, 68),
 ),
 ),
 SizedBox(height: 20),
 Image.network(
-'https://picsum.photos/200',
-width: 200,
-),
+'https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/3b89/live/60e7ae50-03dc-11f0-a387-437e2fb661fc.jpg'
+,width: 200,),
 SizedBox(height: 20),
 Text(
 'Découvrez comment construire une interface simple et élégante.',
 textAlign: TextAlign.center,
 style: TextStyle(fontSize: 16),
+),
+SizedBox(height: 30),
+Row(
+mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+children: [
+ElevatedButton(onPressed: () {
+print("Tu as cliqué sur Commencer.");
+}, child: Text('Commencer')),
+OutlinedButton(
+onPressed: () {
+print("Tu as cliqué sur En savoir plus.");
+},
+child: Text('En savoir plus'),
+),
+],
 ),
 ],
 ),
