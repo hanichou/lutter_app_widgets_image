@@ -41,6 +41,7 @@ Text(
 textAlign: TextAlign.center,
 style: TextStyle(fontSize: 16),
 ),
+TextButton(onPressed: (){print('merci')}, child: Text('clic ici')),
 SizedBox(height: 30),
 Row(
 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -55,7 +56,7 @@ print("Tu as cliqué sur En savoir plus.");
 child: Text('En savoir plus'),
 ),
 ],
-),
+), 
 ],
 ),
 ),
